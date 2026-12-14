@@ -1,7 +1,7 @@
 name,type,Strength,Intellect,Hit Points,Wisdom,Charisma,Agility,Wins,Losses,Level
-Aang,Water Type,10,13,80,15,11,11,0,1,1
-Katara,Earth Type,12,11,102,9,20,19,0,0,1
-Sokka,Air Type,8,6,109,15,16,14,0,0,1
-Toph,Metal Type,6,17,77,15,19,20,0,0,1
-Zuko,Metal Type,15,14,86,6,17,15,0,0,1
-Suki,Metal Type,7,10,93,7,19,19,0,0,1
+Aang,Air Type,10,13,80,15,11,11,0,1,1
+Katara,Water Type,12,11,102,9,20,19,0,0,1
+Sokka,Water Type,11,6,118,15,16,17,1,0,2
+Toph,Earth Type,6,17,77,15,19,20,0,0,1
+Zuko,Fire Type,15,14,86,6,17,15,0,0,1
+Suki,Metal Type,7,10,93,7,19,19,0,1,1

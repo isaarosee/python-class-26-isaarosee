@@ -197,7 +197,7 @@ def heal_character(character): #allows user to randomly heal character without e
     actual_healing = character["current_hp"] - old_hp
     print(character["name"], "uses healing spirit water!")
     print("Gained", actual_healing, "HP!")
-    time.sleep(1)
+    time.sleep(1) #used to have a pause between moves to user can follow the battle better
 #player self-turn
 def player_turn(attacker, defender): #allows user to choose action during their turn, strike heal or special
     print("\nWhat would", attacker["name"], "like to do?")
@@ -240,7 +240,7 @@ def automatic_turn(attacker, defender): #automatically chooses users actions, st
           max(0, defender["current_hp"]))
     time.sleep(1)
 #character stat increase
-def level_up(character): #allows wining character to level up each stat randomly
+def level_up(character): #allows winning character to level up each stat randomly
     print("\nLEVEL UP!")
     character["level"] += 1
     strength_bonus = random.randint(1, 4)
